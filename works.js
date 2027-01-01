@@ -31,7 +31,7 @@ if(home){
   main.innerHTML = `<section class="hero">
     <div><h1>Made by<br>Emma</h1>${wave}<p>写代码，也做手工。</p>
     <a href="#wallpapers" aria-label="向下浏览作品">↓</a></div>
-    <img src="journal.png" alt="星星巫师帽与翻开的魔法书">
+    <img src="journal-640.webp" srcset="journal-640.webp 640w, journal-1080.webp 1080w" sizes="(max-width:690px) 40vw, (min-width:1320px) 486px, 37vw" fetchpriority="high" width="1080" height="1080" alt="星星巫师帽与翻开的魔法书">
     <aside>${['首页',...groups.map(g=>g.label)].map((s,i)=>`<a href="#${i?groups[i-1].id:'top'}" aria-label="${s}">${icon(i)}</a>`).join('')}</aside>
   </section>`
 }
@@ -65,7 +65,7 @@ groups.forEach(({id,title,label,en,items},i)=>{
     const [key,name,desc,tag] = item
     const card = document.createElement('button')
     card.className = 'card '+key
-    card.innerHTML = `<span class="cover"><img draggable="false" loading="lazy" src="covers/${key}.jpg" alt=""></span><span class="info"><small>${tag}</small><strong>${name}</strong><span>${desc}</span></span>`
+    card.innerHTML = `<span class="cover"><img draggable="false" loading="lazy" src="covers/${key}.webp" alt=""></span><span class="info"><small>${tag}</small><strong>${name}</strong><span>${desc}</span></span>`
     card.onclick = ()=>show(item)
     track.append(card)
   })
