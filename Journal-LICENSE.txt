@@ -1,4 +1,9 @@
-Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+Emma Journal Rounded
+Derived from JiangChengYuanTi 500W Version 3.6, LiuPeng, 2021/10/22.
+Source: https://fonts.zeoseven.com/items/59/
+Webfont files provided by ZeoSeven, split with cn-font-split.
+Modified for this portfolio: selected glyphs, converted outlines and
+repackaged as a renamed WOFF2 subset under the SIL Open Font License 1.1.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
